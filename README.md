@@ -17,6 +17,7 @@
 
 | Proyecto | Qué es | Stack |
 |----------|--------|-------|
+| [**PresupuestosPro**](https://github.com/Fertg/PresupuestosPro) · [demo](https://fertg.github.io/PresupuestosPro/web/) | Presupuestos en PDF para freelancers, construido con **SDD**: constitución, specs, plan, tareas y 62 tests | Spec Kit · Claude Code · JavaScript · pdfmake · IndexedDB |
 | [**Orion**](https://github.com/Fertg/Orion) · [frontend](https://github.com/Fertg/OrionFrontend) | Control de gastos con un motor de categorización propio que aprende de las correcciones de cada usuario | Node.js · Express · PostgreSQL · OAuth2 · JWT · React |
 | [**arbitroIA**](https://github.com/Fertg/arbitroIA) | Bot de Telegram que responde dudas del reglamento FIBA leyendo los documentos oficiales | Python · LlamaIndex (RAG) · Mistral · Docker |
 | [**desplazamientosRefBot**](https://github.com/Fertg/desplazamientosRefBot) | Bot que genera los PDF de desplazamientos de árbitros sin guardar datos personales | Python · Telegram · PDF |
